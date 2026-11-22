@@ -1,0 +1,1 @@
+/tmp/vault/stash/payload.md
